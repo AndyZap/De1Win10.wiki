@@ -23,3 +23,6 @@ Also the app does not (and will not) support the firmware uploading to DE1. I.e.
 * (once) From the latest release [DE1Win10 Releases](https://github.com/AndyZap/De1Win10/releases) download 3 appx files, these are the dependencies from Microsoft. You need to have the App Installer app from Microsoft to install these files. If you do not have App Installer, get it from Windows store. Then just click on each file to install it.
 * From the latest release [DE1Win10 Releases](https://github.com/AndyZap/De1Win10/releases) download msixbundle file, this is the actual package for DE1Win10 app. This is the only file you need to update the app when the new release is available. Again, you need the App Installer. Click on the file to install DE1Win10.
 
+# App overview
+
+The 
