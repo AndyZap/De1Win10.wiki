@@ -4,7 +4,7 @@ The app rely on the official [DE1 software](https://decentespresso.com/downloads
 
 # Why a Win10 app? 
 
-Win10 has a native support for Bluetooth Low Energy devices. So it takes just a few lines to connect to a BLE device and start talking to it. It is good to have native support from the OS, instead of relying on third-party libraries.
+Win10 has native support for Bluetooth Low Energy devices. So it takes just a few lines to connect to a BLE device and start talking to it. It is good to have native support from the OS, instead of relying on third-party libraries.
 
 # Why Acaia scales?
 
