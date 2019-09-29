@@ -42,7 +42,11 @@ Move to the second page, Espresso:
 
 ![Second page](https://github.com/AndyZap/De1Win10/blob/master/wiki/pics/f2.png)
 
-Note that the machine is not powered on by default in the beta version, you need to click "Stop" so the machine goes into Idle state from the Sleep state. Although when Disconnect or on any app exceptions the machine is put into Sleep, i.e. there is no separate Sleep button in the app. When you want to close the app, please click Disconnect first.
+_**Note that the machine is not powered on by default in the beta version, you need to click "Stop" so the machine goes into Idle state from the Sleep state. **_
+
+When you click Disconnect or on any app exceptions the machine is put into Sleep, i.e. there is no separate Sleep button in the app. 
+
+_**When you want to close the app, please click Disconnect first (I have not figured out a reliable way to disconnect when the app is closing)**_
 
 On the second page you see the values reported by the machine in the first column, and the target values in the second column.
 
