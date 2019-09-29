@@ -37,12 +37,11 @@ Click "Connect". You shall see DE1 status at the bottom and DE1 firmware version
 
 ![First page](https://github.com/AndyZap/De1Win10/blob/master/wiki/pics/f1.png)
 
-
 Move to the second page, Espresso:
 
 ![Second page](https://github.com/AndyZap/De1Win10/blob/master/wiki/pics/f2.png)
 
-_**Note that the machine is not powered on by default in the beta version, you need to click "Stop" so the machine goes into Idle state from the Sleep state. **_
+_**Note that the machine is not powered on by default in the beta version, you need to click "Stop" so the machine goes into Idle state from the Sleep state.**_
 
 When you click Disconnect or on any app exceptions the machine is put into Sleep, i.e. there is no separate Sleep button in the app. 
 
