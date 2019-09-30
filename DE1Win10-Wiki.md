@@ -57,6 +57,8 @@ If Acaia scales are connected, you can see weight reading as well.
 
 Use the Bean Weight button to record the beans weight. The button copies the current value from Weight into the Bean weight box. Also if a valid Ratio is set, then it calculates the target weight (the second column, opposite Weight value). You can also enter the values manually. If you want to set the target weight yourself (and do not update it by the Bean Weight button), then enter non-valid value into the Ratio box (e.g. prefix value with X). The stop at weight feature does not work if the scale is not connected.
 
+_**Before pressing Espresso button tare the scale, the auto-tare does not work in Beta**_
+
 ### Page 3. Water and Steam
 
 ![Third page](https://github.com/AndyZap/De1Win10/blob/master/wiki/pics/f3.png)
